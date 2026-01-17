@@ -21,7 +21,7 @@ export default function App() {
 
   // 🌙 Midnight unlock in IST
   useEffect(() => {
-    const birthdayTimeIST = new Date("2026-01-06T00:00:00+05:30"); // ISO string with IST offset
+    const birthdayTimeIST = new Date("2026-02-06T00:00:00+05:30"); // ISO string with IST offset
 
     const checkUnlock = () => {
       const now = new Date();
